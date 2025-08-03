@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>java script inheritance</h1>
+        <p id="details"></p>
+        <script>
+            class car{
+                constructor(brand){
+                    this.carname=brand;
+                }
+                present(){
+                    return'i have a '+this.carname;
+                }
+            }
+            class model extends car{
+                constructor(brand,mod){
+                    super(brand);
+                    this.mod=mod;
+                }
+                show(){
+                    return this.present()+', it is a '+this.mod;
+                }
+            }
+            let mycar=new model('ford','mustang');
+            document.getElementById('details').innerHTML=mycar.show();
+        </script>
+    </body>
+</html>
